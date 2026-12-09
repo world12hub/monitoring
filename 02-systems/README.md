@@ -145,6 +145,11 @@ Push
 P.S.: если при запуске некоторые контейнеры будут падать с ошибкой - проставьте им режим `Z`, например
 `./data:/var/lib:Z`
 #
+
+**Ответ:**
+
+<img width="1910" height="839" alt="image" src="https://github.com/user-attachments/assets/b72b4f37-a211-463a-a0d2-d3ca3f9fd121" />
+
 8. Перейдите в веб-интерфейс Chronograf (http://localhost:8888) и откройте вкладку Data explorer.
         
     - Нажмите на кнопку Add a query
@@ -153,6 +158,11 @@ P.S.: если при запуске некоторые контейнеры б�
     - Вверху вы можете увидеть запрос, аналогичный SQL-синтаксису. Поэкспериментируйте с запросом, попробуйте изменить группировку и интервал наблюдений.
 
 Для выполнения задания приведите скриншот с отображением метрик утилизации cpu из веб-интерфейса.
+
+**Ответ:**
+
+<img width="1919" height="820" alt="image" src="https://github.com/user-attachments/assets/c6ebcf85-5885-4376-a979-f804844b688d" />
+
 #
 9. Изучите список [telegraf inputs](https://github.com/influxdata/telegraf/tree/master/plugins/inputs). 
 Добавьте в конфигурацию telegraf следующий плагин - [docker](https://github.com/influxdata/telegraf/tree/master/plugins/inputs/docker):
@@ -180,6 +190,11 @@ P.S.: если при запуске некоторые контейнеры б�
 
 После настройке перезапустите telegraf, обновите веб интерфейс и приведите скриншотом список `measurments` в 
 веб-интерфейсе базы telegraf.autogen . Там должны появиться метрики, связанные с docker.
+
+**Ответ:**
+
+<img width="1919" height="886" alt="image" src="https://github.com/user-attachments/assets/42acffdd-8595-43e7-b4c9-ea838f2036f5" />
+
 
 Факультативно можете изучить какие метрики собирает telegraf после выполнения данного задания.
 

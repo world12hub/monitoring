@@ -71,6 +71,7 @@
 
 <details>
   <summary>Нажмите, чтобы посмотреть JSON MODEL</summary>
+
 ```json
 {
   "annotations": {

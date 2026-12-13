@@ -49,12 +49,18 @@
 
 **Ответ:**
 
-<img width="1919" height="835" alt="image" src="https://github.com/user-attachments/assets/1ebb4e01-37f9-4fe7-8b80-cfa978d545c8" />
+<img width="1919" height="769" alt="image" src="https://github.com/user-attachments/assets/55780a0e-abc5-4bc6-812b-9ce2648f0d10" />
+
 
 ## Задание 3
 
 1. Создайте для каждой Dashboard подходящее правило alert — можно обратиться к первой лекции в блоке «Мониторинг».
 1. В качестве решения задания приведите скриншот вашей итоговой Dashboard.
+
+**Ответ:**
+
+<img width="1919" height="769" alt="image" src="https://github.com/user-attachments/assets/55780a0e-abc5-4bc6-812b-9ce2648f0d10" />
+
 
 ## Задание 4
 
